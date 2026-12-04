@@ -1,0 +1,28 @@
+{
+  "name": "@madebyspook/brand",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Canonical tokens and assets for the Made by Spook brand",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/madebyspook/brand.git"
+  },
+  "exports": {
+    ".": "./dist/index.cjs",
+    "./tokens.css": "./dist/tokens.css",
+    "./tokens.scss": "./dist/tokens.scss",
+    "./tokens.json": "./dist/tokens.json",
+    "./assets/*": "./assets/*"
+  },
+  "files": ["assets", "dist", "scripts/build.mjs", "tokens.json"],
+  "bin": {
+    "madebyspook-tokens": "./scripts/build.mjs"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "prepare": "npm run build"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
