@@ -11,3 +11,8 @@
 
 - Increment the version in `package.json` and synchronize any corresponding lockfile.
 - Distribute versions through matching Git tags after merging the PR.
+
+## Validation
+
+- Run `npm run build` for token changes.
+- When changing package exports or assets, verify a clean Git install and the affected consumer build.

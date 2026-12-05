@@ -5,7 +5,7 @@ Single source of truth for Made by Spook design tokens and brand assets.
 ## Installation
 
 ```sh
-npm install 'git+https://github.com/madebyspook/brand.git#v0.1.0'
+npm install 'git+https://github.com/madebyspook/brand.git#v0.2.0'
 ```
 
 ## Development
