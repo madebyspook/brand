@@ -26,7 +26,7 @@ function describeToken(token) {
 }
 
 const groups = Object.entries(tokens);
-const out = new URL('../dist/', import.meta.url);
+const out = new URL('../src/', import.meta.url);
 await mkdir(out, { recursive: true });
 
 for (const [name, content] of Object.entries({

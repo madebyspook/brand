@@ -1,0 +1,30 @@
+:root {
+  --color-electric: #3C86FF;
+  --color-cosmic: #4545D9;
+  --color-ice: #00D9F5;
+  --color-plasma: #F044C8;
+  --color-neon: #D6E5FF;
+  --background-primary: #0F0F14;
+  --background-secondary: #131620;
+  --background-tertiary: #171B27;
+  --background-input: #0F0F14;
+  --text-primary: #CCDCF5;
+  --text-secondary: #6A7C99;
+  --text-muted: #4F6180;
+  --border-default: #25355B;
+  --interaction-default: #1B2336;
+  --radius-small: 4px;
+  --radius-medium: 8px;
+  --radius-large: 16px;
+  --radius-panel: 20px;
+  --radius-card: 16px;
+  --radius-pill: 999px;
+  --glass-opacity-light: 10%;
+  --glass-opacity-medium: 72%;
+  --glass-opacity-heavy: 94%;
+  --glass-blur-small: 8px;
+  --glass-blur-medium: 12px;
+  --glass-blur-large: 16px;
+  --shadow-raised: 0 .75rem 2rem color-mix(in srgb, #0F0F14 65%, transparent);
+  --glow-default: 0 0 .55rem color-mix(in srgb, #3C86FF 50%, transparent);
+}

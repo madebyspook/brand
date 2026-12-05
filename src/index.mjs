@@ -1,0 +1,9 @@
+export const color = {"electric":"#3C86FF","cosmic":"#4545D9","ice":"#00D9F5","plasma":"#F044C8","neon":"#D6E5FF"};
+export const background = {"primary":"#0F0F14","secondary":"#131620","tertiary":"#171B27","input":"#0F0F14"};
+export const text = {"primary":"#CCDCF5","secondary":"#6A7C99","muted":"#4F6180"};
+export const border = {"default":"#25355B"};
+export const interaction = {"default":"#1B2336"};
+export const radius = {"small":"4px","medium":"8px","large":"16px","panel":"20px","card":"16px","pill":"999px"};
+export const glass = {"opacity":{"light":"10%","medium":"72%","heavy":"94%"},"blur":{"small":"8px","medium":"12px","large":"16px"}};
+export const shadow = {"raised":"0 .75rem 2rem color-mix(in srgb, #0F0F14 65%, transparent)"};
+export const glow = {"default":"0 0 .55rem color-mix(in srgb, #3C86FF 50%, transparent)"};

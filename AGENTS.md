@@ -2,17 +2,13 @@
 
 ## Architecture
 
-- Maintain `tokens.json` as the single source of truth. Never manually edit generated exports.
-- Keep approved brand assets in `assets/`. Keep experiments, project-specific assets and components outside this package.
+- Maintain `tokens.json` as the single source of truth for shared styling values.
+- Keep approved brand assets in `assets/`. Keep experiments, project-specific assets and components outside this repository.
 - Include fonts only when their license permits redistribution.
 - Keep token generation dependency-free.
-
-## Versioning
-
-- Increment the version in `package.json` and synchronize any corresponding lockfile.
-- Distribute versions through matching Git tags after merging the PR.
+- Run `node scripts/build.mjs` after every token change and include the regenerated `src/` exports in the same commit as `tokens.json`. Never edit generated exports manually.
+- Consumers fetch individual files from GitHub’s `main` branch.
 
 ## Validation
 
-- Run `npm run build` for token changes.
-- When changing package exports or assets, verify a clean Git install and the affected consumer build.
+- When changing generated exports, verify that they work as standalone files in a consumer.
