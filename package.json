@@ -8,16 +8,15 @@
     "url": "https://github.com/madebyspook/brand.git"
   },
   "exports": {
-    ".": "./dist/index.mjs",
-    "./tokens.css": "./dist/tokens.css",
-    "./tokens.scss": "./dist/tokens.scss",
+    ".": "./src/index.mjs",
+    "./tokens.css": "./src/tokens.css",
+    "./tokens.scss": "./src/tokens.scss",
     "./tokens.json": "./tokens.json",
     "./assets/*": "./assets/*"
   },
-  "files": ["assets", "dist", "scripts/build.mjs", "tokens.json"],
+  "files": ["assets", "src", "tokens.json"],
   "scripts": {
-    "build": "node scripts/build.mjs",
-    "prepare": "npm run build"
+    "build": "node scripts/build.mjs"
   },
   "engines": {
     "node": ">=22"
