@@ -1,11 +1,11 @@
 # Made by Spook — Brand
 
-Single source of truth for Made by Spook design tokens and brand assets.
+Shared styling tokens and brand assets for Made by Spook.
 
-## Installation
+Download the files you need from `main`.
 
-```sh
-npm install 'git+https://github.com/madebyspook/brand.git#<version-tag>'
-```
-
-Replace `<version-tag>` with the desired [release tag](https://github.com/madebyspook/brand/tags).
+- [CSS custom properties](https://raw.githubusercontent.com/madebyspook/brand/main/src/tokens.css)
+- [SCSS variables](https://raw.githubusercontent.com/madebyspook/brand/main/src/tokens.scss)
+- [JavaScript tokens](https://raw.githubusercontent.com/madebyspook/brand/main/src/index.mjs)
+- [TypeScript declarations](https://raw.githubusercontent.com/madebyspook/brand/main/src/index.d.mts), used alongside `index.mjs`
+- [Brand assets](https://github.com/madebyspook/brand/tree/main/assets)
