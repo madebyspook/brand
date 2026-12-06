@@ -2,6 +2,8 @@
 
 Shared styling tokens and brand assets for Made by Spook.
 
+Current version is `v0.5.0`.
+
 Download the files you need from `main`.
 
 - [CSS custom properties](https://raw.githubusercontent.com/madebyspook/brand/main/src/tokens.css)
