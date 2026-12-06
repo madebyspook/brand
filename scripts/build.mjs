@@ -1,5 +1,19 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 
+/** Formats each glow intensity for box shadows, text shadows, and drop-shadow filters. */
+function generateGlow(intensities) {
+  const glow = { box: {}, text: {}, drop: {} };
+  for (const [intensity, layers] of Object.entries(intensities)) {
+    if (!layers.length) continue;
+
+    glow.box[intensity] = layers.map(({ blur, spread, color }) =>
+      `0 0 ${blur}px${spread ? ` ${spread}px` : ''} ${color}`);
+    glow.text[intensity] = layers.map(({ blur, color }) => `0 0 ${blur}px ${color}`);
+    glow.drop[intensity] = layers.map(({ blur, color }) => `drop-shadow(0 0 ${blur / 2}px ${color})`).join(' ');
+  }
+  return glow;
+}
+
 /** Generates flat CSS and SCSS variables from nested tokens. */
 function generateStyles(group, prefix = '') {
   for (const [name, value] of Object.entries(group)) {
@@ -14,6 +28,7 @@ function generateStyles(group, prefix = '') {
 
 /** Top-level group names must be valid JavaScript identifiers for named exports. */
 const source = JSON.parse(await readFile(new URL('../tokens.json', import.meta.url), 'utf8'));
+source.glow = generateGlow(source.glow);
 
 /** Resolves token references, joins multiline values, and omits empty placeholders. */
 function resolveReferences(value, path = '', chain = []) {

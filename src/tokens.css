@@ -34,6 +34,10 @@
   --glass-clear-opacity: 14%;
   --glass-clear-blur: 3px;
   --shadow-raised: 0 .75rem 2rem color-mix(in srgb, #0F0F14 65%, transparent);
-  --glow-default: 0 0 3px 1px #3C86FFCC, 0 0 8px 0.5px #3C86FF80, 0 0 14px #3C86FF40;
-  --glow-strong: 0 0 3px 1px #3C86FF, 0 0 8px 2px #3C86FFCC, 0 0 16px 4px #3C86FF88, 0 0 28px 6px #3C86FF44;
+  --glow-box-default: 0 0 3px 1px #3C86FFCC, 0 0 8px 0.5px #3C86FF80, 0 0 14px #3C86FF40;
+  --glow-box-strong: 0 0 3px 1px #3C86FF, 0 0 8px 2px #3C86FFCC, 0 0 16px 4px #3C86FF88, 0 0 28px 6px #3C86FF44;
+  --glow-text-default: 0 0 3px #3C86FFCC, 0 0 8px #3C86FF80, 0 0 14px #3C86FF40;
+  --glow-text-strong: 0 0 3px #3C86FF, 0 0 8px #3C86FFCC, 0 0 16px #3C86FF88, 0 0 28px #3C86FF44;
+  --glow-drop-default: drop-shadow(0 0 1.5px #3C86FFCC) drop-shadow(0 0 4px #3C86FF80) drop-shadow(0 0 7px #3C86FF40);
+  --glow-drop-strong: drop-shadow(0 0 1.5px #3C86FF) drop-shadow(0 0 4px #3C86FFCC) drop-shadow(0 0 8px #3C86FF88) drop-shadow(0 0 14px #3C86FF44);
 }
