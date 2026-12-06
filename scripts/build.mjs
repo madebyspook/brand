@@ -15,8 +15,15 @@ function generateStyles(group, prefix = '') {
 /** Top-level group names must be valid JavaScript identifiers for named exports. */
 const source = JSON.parse(await readFile(new URL('../tokens.json', import.meta.url), 'utf8'));
 
-/** Omits empty placeholders and resolves references to populated tokens. */
+/** Resolves token references, joins multiline values, and omits empty placeholders. */
 function resolveReferences(value, path = '', chain = []) {
+  if (Array.isArray(value)) {
+    return value.map((entry) => {
+      if (typeof entry !== 'string') throw new Error(`Expected string entries in ${path}`);
+      return resolveReferences(entry, path, chain);
+    }).join(', ');
+  }
+
   if (typeof value === 'object') {
     return Object.fromEntries(Object.entries(value)
       .filter(([, child]) => child !== '')
@@ -30,9 +37,10 @@ function resolveReferences(value, path = '', chain = []) {
     }
 
     const target = reference.split('.').reduce((group, name) => (
-      group && typeof group === 'object' && Object.hasOwn(group, name) ? group[name] : undefined
+      group && typeof group === 'object' && !Array.isArray(group) && Object.hasOwn(group, name)
+        ? group[name] : undefined
     ), source);
-    if (typeof target !== 'string' || target === '') {
+    if ((typeof target !== 'string' && !Array.isArray(target)) || target === '') {
       throw new Error(`Unresolved token reference {${reference}} in ${path}`);
     }
     return resolveReferences(target, reference, nextChain);
