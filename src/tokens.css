@@ -25,6 +25,9 @@
   --glass-blur-small: 8px;
   --glass-blur-medium: 12px;
   --glass-blur-large: 16px;
+  --glass-clear-color: #D6E5FF;
+  --glass-clear-opacity: 14%;
+  --glass-clear-blur: 3px;
   --shadow-raised: 0 .75rem 2rem color-mix(in srgb, #0F0F14 65%, transparent);
   --glow-default: 0 0 .55rem color-mix(in srgb, #3C86FF 50%, transparent);
 }
