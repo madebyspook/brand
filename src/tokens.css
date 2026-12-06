@@ -34,4 +34,5 @@
   --glass-clear-blur: 3px;
   --shadow-raised: 0 .75rem 2rem color-mix(in srgb, #0F0F14 65%, transparent);
   --glow-default: 0 0 .55rem color-mix(in srgb, #3C86FF 50%, transparent);
+  --glow-strong: 0 0 3px 1px #3C86FF, 0 0 8px 2px #3C86FFCC, 0 0 16px 4px #3C86FF88, 0 0 28px 6px #3C86FF44;
 }

@@ -13,7 +13,33 @@ function generateStyles(group, prefix = '') {
 }
 
 /** Top-level group names must be valid JavaScript identifiers for named exports. */
-const tokens = JSON.parse(await readFile(new URL('../tokens.json', import.meta.url), 'utf8'));
+const source = JSON.parse(await readFile(new URL('../tokens.json', import.meta.url), 'utf8'));
+
+/** Replaces token references with their values and reports invalid reference chains. */
+function resolveReferences(value, path = '', chain = []) {
+  if (typeof value === 'object') {
+    return Object.fromEntries(Object.entries(value).map(([name, child]) => [
+      name, resolveReferences(child, path ? `${path}.${name}` : name),
+    ]));
+  }
+
+  return value.replace(/\{([^{}]*)\}/g, (_, reference) => {
+    const nextChain = [...chain, path];
+    if (nextChain.includes(reference)) {
+      throw new Error(`Circular token reference: ${[...nextChain, reference].join(' -> ')}`);
+    }
+
+    const target = reference.split('.').reduce((group, name) => (
+      group && typeof group === 'object' && Object.hasOwn(group, name) ? group[name] : undefined
+    ), source);
+    if (typeof target !== 'string') {
+      throw new Error(`Unresolved token reference {${reference}} in ${path}`);
+    }
+    return resolveReferences(target, reference, nextChain);
+  });
+}
+
+const tokens = resolveReferences(source);
 const css = [];
 const scss = [];
 generateStyles(tokens);

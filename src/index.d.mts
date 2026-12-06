@@ -4,4 +4,4 @@ export declare const light: {  };
 export declare const radius: { "small": string; "medium": string; "large": string; "panel": string; "card": string; "pill": string; };
 export declare const glass: { "opacity": { "light": string; "medium": string; "heavy": string; }; "blur": { "small": string; "medium": string; "large": string; }; "clear": { "color": string; "opacity": string; "blur": string; }; };
 export declare const shadow: { "raised": string; };
-export declare const glow: { "default": string; };
+export declare const glow: { "default": string; "strong": string; };
