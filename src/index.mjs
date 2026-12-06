@@ -1,5 +1,5 @@
 export const color = {"electric":"#3C86FF","electric-light":"#80B0FF","cosmic":"#4545D9","cosmic-light":"#9C9CFA","ice":"#00D9F5","ice-light":"#8ACED7","plasma":"#F044C8","plasma-light":"#FF99E7","neon":"#D6E5FF"};
-export const dark = {"background":{"primary":"#0F0F14","secondary":"#131620","tertiary":"#171B27","input":"#0F0F14"},"text":{"primary":"#CCDCF5","secondary":"#6A7C99","muted":"#4F6180"},"border":{"default":"#25355B"},"interaction":{"default":"#1B2336"}};
+export const dark = {"background":{"primary":"#0F0F14","secondary":"#131620","tertiary":"#171B27","input":"#0F0F14"},"text":{"primary":"#CCDCF5","secondary":"#6A7C99","muted":"#4F6180"},"border":{"default":"#25355B"},"interaction":{"default":"#1B2336","strong":"#293551"}};
 export const light = {};
 export const radius = {"small":"4px","medium":"8px","large":"16px","panel":"20px","card":"16px","pill":"999px"};
 export const glass = {"opacity":{"light":"10%","medium":"72%","heavy":"94%"},"blur":{"small":"8px","medium":"12px","large":"16px"},"clear":{"color":"#D6E5FF","opacity":"14%","blur":"3px"}};
