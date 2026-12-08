@@ -18,11 +18,9 @@
   --dark-border-default: #25355B;
   --dark-interaction-default: #1B2336;
   --dark-interaction-strong: #293551;
-  --radius-small: 4px;
-  --radius-medium: 8px;
-  --radius-large: 16px;
-  --radius-panel: 20px;
-  --radius-card: 16px;
+  --radius-small: 6px;
+  --radius-medium: 12px;
+  --radius-large: 18px;
   --radius-pill: 999px;
   --glass-clear-blur: 3px;
   --glass-clear-saturation: 1.25;
