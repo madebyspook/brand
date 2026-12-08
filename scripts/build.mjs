@@ -20,8 +20,8 @@ function generateStyles(group, prefix = '') {
     if (typeof value === 'object') {
       generateStyles(value, `${prefix}${name}-`);
     } else {
-      css.push(`  --${prefix}${name}: ${value};`);
-      scss.push(`$${prefix}${name}: ${value};`);
+      css.push(`  --brand-${prefix}${name}: ${value};`);
+      scss.push(`$brand-${prefix}${name}: ${value};`);
     }
   }
 }
