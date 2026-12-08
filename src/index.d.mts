@@ -1,4 +1,4 @@
-/* Made by Spook Brand v1.0.0 */
+/* Made by Spook Brand v1.0.1 */
 export declare const color: { "electric": string; "electric-light": string; "cosmic": string; "cosmic-light": string; "ice": string; "ice-light": string; "plasma": string; "plasma-light": string; "neon": string; };
 export declare const dark: { "background": { "primary": string; "secondary": string; "tertiary": string; "input": string; }; "text": { "primary": string; "secondary": string; "muted": string; }; "border": { "default": string; }; "interaction": { "default": string; "strong": string; }; };
 export declare const light: {  };
