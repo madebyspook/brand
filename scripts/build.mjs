@@ -75,6 +75,9 @@ function describeToken(token) {
 }
 
 const groups = Object.entries(tokens);
+const readme = await readFile(new URL('../README.md', import.meta.url), 'utf8');
+const version = readme.match(/Current version is `(v\d+\.\d+\.\d+)`\./)?.[1];
+if (!version) throw new Error('Current version not found in README.md');
 const out = new URL('../src/', import.meta.url);
 await mkdir(out, { recursive: true });
 
@@ -84,5 +87,5 @@ for (const [name, content] of Object.entries({
   'index.mjs': `${groups.map(([name, value]) => `export const ${name} = ${JSON.stringify(value)};`).join('\n')}\n`,
   'index.d.mts': `${groups.map(([name, value]) => `export declare const ${name}: ${describeToken(value)};`).join('\n')}\n`,
 })) {
-  await writeFile(new URL(name, out), content);
+  await writeFile(new URL(name, out), `/* Made by Spook Brand ${version} */\n${content}`);
 }

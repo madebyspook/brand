@@ -1,8 +1,7 @@
 # Made by Spook — Brand
+Current version is `v1.0.0`.
 
 Shared styling tokens and brand assets for Made by Spook.
-
-Current version is `v0.11.0`.
 
 Download the files you need from `main`.
 
