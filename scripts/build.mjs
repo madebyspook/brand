@@ -1,4 +1,5 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { generateDocs } from './docs.mjs';
 
 /** Formats each glow intensity for box shadows, text shadows, and drop-shadow filters. */
 function generateGlow(intensities) {
@@ -28,7 +29,8 @@ function generateStyles(group, prefix = '') {
 
 /** Top-level group names must be valid JavaScript identifiers for named exports. */
 const source = JSON.parse(await readFile(new URL('../tokens.json', import.meta.url), 'utf8'));
-source.glow = generateGlow(source.glow);
+const glowDefinitions = source.glow;
+source.glow = generateGlow(glowDefinitions);
 
 /** Resolves token references, joins multiline values, and omits empty placeholders. */
 function resolveReferences(value, path = '', chain = []) {
@@ -89,3 +91,7 @@ for (const [name, content] of Object.entries({
 })) {
   await writeFile(new URL(name, out), `/* Made by Spook Brand ${version} */\n${content}`);
 }
+
+await generateDocs(tokens, Object.fromEntries(Object.entries(glowDefinitions).map(([name, layers]) => [
+  name, layers.map((layer) => ({ ...layer, color: resolveReferences(layer.color) })),
+])));

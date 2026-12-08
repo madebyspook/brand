@@ -6,7 +6,8 @@
 - Keep approved brand assets in `assets/`. Keep experiments, project-specific assets and components outside this repository.
 - Include fonts only when their license permits redistribution.
 - Keep token generation dependency-free.
-- Run `node scripts/build.mjs` after every token or version change and include the regenerated `src/` exports in the same commit. Never edit generated exports manually.
+- Run `node scripts/build.mjs` after token, version, or asset changes. Include regenerated `src/` exports and README previews in the same commit; never edit generated files manually.
+- Keep generated documentation previews in `docs/previews/`, separate from approved brand assets.
 - Consumers fetch individual files from GitHub’s `main` branch.
 
 ## Versioning
