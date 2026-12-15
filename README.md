@@ -2,7 +2,7 @@
 
 <img src="assets/logos/logo.webp" alt="Made by Spook combined logo" width="240">
 
-Current version is `v1.0.1`.
+Current version is `v1.2.0`.
 
 Shared styling tokens and brand assets for Made by Spook.
 
@@ -80,7 +80,7 @@ The same scene appears behind each preset. Blur and saturation are simulated in 
 ## Brand assets
 
 <table>
-<tr><td align="center"><a href="assets/logos/ghost.webp"><img src="assets/logos/ghost.webp" alt="logos/ghost.webp" width="140"></a><br><a href="assets/logos/ghost.webp">ghost.webp</a></td><td align="center"><a href="assets/logos/logo.webp"><img src="assets/logos/logo.webp" alt="logos/logo.webp" width="140"></a><br><a href="assets/logos/logo.webp">logo.webp</a></td><td align="center"><a href="assets/logos/made-by.svg"><img src="assets/logos/made-by.svg" alt="logos/made-by.svg" width="140"></a><br><a href="assets/logos/made-by.svg">made-by.svg</a></td><td align="center"><a href="assets/logos/spook.webp"><img src="assets/logos/spook.webp" alt="logos/spook.webp" width="140"></a><br><a href="assets/logos/spook.webp">spook.webp</a></td></tr>
+<tr><td align="center"><a href="assets/logos/ghost.webp"><img src="assets/logos/ghost.webp" alt="logos/ghost.webp" width="140"></a><br><a href="assets/logos/ghost.webp">ghost.webp</a></td><td align="center"><a href="assets/logos/logo.webp"><img src="assets/logos/logo.webp" alt="logos/logo.webp" width="140"></a><br><a href="assets/logos/logo.webp">logo.webp</a></td><td align="center"><a href="assets/logos/made-by.webp"><img src="assets/logos/made-by.webp" alt="logos/made-by.webp" width="140"></a><br><a href="assets/logos/made-by.webp">made-by.webp</a></td><td align="center"><a href="assets/logos/wordmark.webp"><img src="assets/logos/wordmark.webp" alt="logos/wordmark.webp" width="140"></a><br><a href="assets/logos/wordmark.webp">wordmark.webp</a></td></tr>
 </table>
 
 <!-- GENERATED REFERENCE END -->
