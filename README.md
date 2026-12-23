@@ -58,9 +58,9 @@ The same scene appears behind each preset. Blur and saturation are simulated in 
 <tr><td align="center"><code>blur</code><br><code>3px</code></td><td align="center"><code>blur</code><br><code>8px</code></td><td align="center"><code>blur</code><br><code>8px</code></td></tr>
 <tr><td align="center"><code>saturation</code><br><code>1.25</code></td><td align="center"><code>saturation</code><br><code>1.25</code></td><td align="center"><code>saturation</code><br><code>1.25</code></td></tr>
 <tr><td align="center"><code>fill.color</code><br><code>#D6E5FF</code></td><td align="center"><code>fill.color</code><br><code>#D6E5FF</code></td><td align="center"><code>fill.color</code><br><code>#0F0F14</code></td></tr>
-<tr><td align="center"><code>fill.opacity</code><br><code>0%</code></td><td align="center"><code>fill.opacity</code><br><code>14%</code></td><td align="center"><code>fill.opacity</code><br><code>14%</code></td></tr>
+<tr><td align="center"><code>fill.opacity</code><br><code>0%</code></td><td align="center"><code>fill.opacity</code><br><code>15%</code></td><td align="center"><code>fill.opacity</code><br><code>15%</code></td></tr>
 <tr><td align="center"><code>border.color</code><br><code>#D6E5FF</code></td><td align="center"><code>border.color</code><br><code>#D6E5FF</code></td><td align="center"><code>border.color</code><br><code>#0F0F14</code></td></tr>
-<tr><td align="center"><code>border.opacity</code><br><code>14%</code></td><td align="center"><code>border.opacity</code><br><code>32%</code></td><td align="center"><code>border.opacity</code><br><code>14%</code></td></tr>
+<tr><td align="center"><code>border.opacity</code><br><code>20%</code></td><td align="center"><code>border.opacity</code><br><code>20%</code></td><td align="center"><code>border.opacity</code><br><code>20%</code></td></tr>
 </table>
 
 ### Blur
