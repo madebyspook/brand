@@ -23,6 +23,9 @@
   --brand-radius-medium: 12px;
   --brand-radius-large: 18px;
   --brand-radius-pill: 999px;
+  --brand-glass-blur-off: 0px;
+  --brand-glass-blur-weak: 3px;
+  --brand-glass-blur-strong: 8px;
   --brand-glass-lens-weak: 100;
   --brand-glass-lens-strong: 240;
   --brand-glass-lens-strength: 0.2;

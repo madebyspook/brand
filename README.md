@@ -63,6 +63,13 @@ The same scene appears behind each preset. Blur and saturation are simulated in 
 <tr><td align="center"><code>border.opacity</code><br><code>14%</code></td><td align="center"><code>border.opacity</code><br><code>32%</code></td><td align="center"><code>border.opacity</code><br><code>14%</code></td></tr>
 </table>
 
+### Blur
+
+<table>
+<tr><td align="center"><code>off</code></td><td align="center"><code>weak</code></td><td align="center"><code>strong</code></td></tr>
+<tr><td align="center"><code>0px</code></td><td align="center"><code>3px</code></td><td align="center"><code>8px</code></td></tr>
+</table>
+
 ### Lens
 
 Weak and strong set the displacement scale. Both use the same optical settings.
