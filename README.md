@@ -74,7 +74,7 @@ The same scene appears behind each preset. Blur and saturation are simulated in 
 
 <table>
 <tr><td align="center"><code>weak</code></td><td align="center"><code>strong</code></td></tr>
-<tr><td align="center"><code>100</code></td><td align="center"><code>240</code></td></tr>
+<tr><td align="center"><code>60</code></td><td align="center"><code>240</code></td></tr>
 </table>
 
 ### Glass sheen
