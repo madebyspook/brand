@@ -34,6 +34,16 @@
   --brand-glass-lens-curvature: 0.5;
   --brand-glass-lens-bend: 0.5;
   --brand-glass-lens-edge-width: 0.1;
+  --brand-glass-sheen-weak-intensity: 1;
+  --brand-glass-sheen-weak-sheen: 1;
+  --brand-glass-sheen-weak-width: 5px;
+  --brand-glass-sheen-weak-falloff: 3;
+  --brand-glass-sheen-weak-angle: 42deg;
+  --brand-glass-sheen-strong-intensity: 2;
+  --brand-glass-sheen-strong-sheen: 1.8;
+  --brand-glass-sheen-strong-width: 5px;
+  --brand-glass-sheen-strong-falloff: 1;
+  --brand-glass-sheen-strong-angle: 42deg;
   --brand-glass-glow-weak-intensity: 2;
   --brand-glass-glow-weak-border-color: #ffffff;
   --brand-glass-glow-weak-border-opacity: 20%;

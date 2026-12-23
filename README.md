@@ -84,6 +84,17 @@ Weak and strong set the displacement scale. Both use the same optical settings.
 <tr><td align="center"><code>0.2</code></td><td align="center"><code>25</code></td><td align="center"><code>0.2</code></td><td align="center"><code>0.5</code></td><td align="center"><code>0.5</code></td><td align="center"><code>0.1</code></td></tr>
 </table>
 
+### Glass sheen
+
+<table>
+<tr><td align="center">Property</td><td align="center">Weak</td><td align="center">Strong</td></tr>
+<tr><td align="center"><code>intensity</code></td><td align="center"><code>1</code></td><td align="center"><code>2</code></td></tr>
+<tr><td align="center"><code>sheen</code></td><td align="center"><code>1</code></td><td align="center"><code>1.8</code></td></tr>
+<tr><td align="center"><code>width</code></td><td align="center"><code>5px</code></td><td align="center"><code>5px</code></td></tr>
+<tr><td align="center"><code>falloff</code></td><td align="center"><code>3</code></td><td align="center"><code>1</code></td></tr>
+<tr><td align="center"><code>angle</code></td><td align="center"><code>42deg</code></td><td align="center"><code>42deg</code></td></tr>
+</table>
+
 ### Glass glow
 
 **weak** — Border <code>#ffffff</code> at <code>20%</code> opacity. Glow intensity <code>2</code> multiplies both layers.
