@@ -84,10 +84,7 @@ export async function generateDocs(tokens, glowDefinitions) {
 
   sections.push('### Blur\n', table([Object.keys(blur).map(code), Object.values(blur).map(code)]));
 
-  const { weak, strong, ...shared } = lens;
-  sections.push('### Lens\n', 'Weak and strong set the displacement scale. Both use the same optical settings.\n',
-    table([[code('weak'), code('strong')], [code(weak), code(strong)]]),
-    table([Object.keys(shared).map(code), Object.values(shared).map(code)]));
+  sections.push('### Lens displacement scale\n', table([Object.keys(lens.scale).map(code), Object.values(lens.scale).map(code)]));
 
   sections.push('### Glass sheen\n', table([
     ['Property', 'Weak', 'Strong'],

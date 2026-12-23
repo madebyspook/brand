@@ -26,14 +26,8 @@
   --brand-glass-blur-off: 0px;
   --brand-glass-blur-weak: 3px;
   --brand-glass-blur-strong: 8px;
-  --brand-glass-lens-weak: 100;
-  --brand-glass-lens-strong: 240;
-  --brand-glass-lens-strength: 0.2;
-  --brand-glass-lens-dispersion: 25;
-  --brand-glass-lens-depth: 0.2;
-  --brand-glass-lens-curvature: 0.5;
-  --brand-glass-lens-bend: 0.5;
-  --brand-glass-lens-edge-width: 0.1;
+  --brand-glass-lens-scale-weak: 100;
+  --brand-glass-lens-scale-strong: 240;
   --brand-glass-sheen-weak-intensity: 1;
   --brand-glass-sheen-weak-sheen: 1;
   --brand-glass-sheen-weak-width: 5px;
