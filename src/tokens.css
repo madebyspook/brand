@@ -23,6 +23,14 @@
   --brand-radius-medium: 12px;
   --brand-radius-large: 18px;
   --brand-radius-pill: 999px;
+  --brand-glass-lens-weak: 100;
+  --brand-glass-lens-strong: 240;
+  --brand-glass-lens-strength: 0.2;
+  --brand-glass-lens-dispersion: 25;
+  --brand-glass-lens-depth: 0.2;
+  --brand-glass-lens-curvature: 0.5;
+  --brand-glass-lens-bend: 0.5;
+  --brand-glass-lens-edge-width: 0.1;
   --brand-glass-clear-blur: 3px;
   --brand-glass-clear-saturation: 1.25;
   --brand-glass-clear-fill-color: #D6E5FF;

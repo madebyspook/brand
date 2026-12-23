@@ -67,19 +67,25 @@ export async function generateDocs(tokens, glowDefinitions) {
   // The unfiltered scene is repeated behind each clipped, filtered glass panel.
   const scene = `<radialGradient id="electric"><stop stop-color="${tokens.color.electric}" stop-opacity=".38"/><stop offset="1" stop-color="${tokens.color.electric}" stop-opacity="0"/></radialGradient><radialGradient id="cosmic"><stop stop-color="${tokens.color.cosmic}" stop-opacity=".5"/><stop offset="1" stop-color="${tokens.color.cosmic}" stop-opacity="0"/></radialGradient>`;
   const background = `<rect width="240" height="120" fill="${tokens.dark.background.primary}"/><ellipse cx="57" cy="70" rx="105" ry="70" fill="url(#electric)"/><ellipse cx="181" cy="35" rx="105" ry="70" fill="url(#cosmic)"/><g fill="${tokens.color.neon}" opacity=".55"><circle cx="21" cy="28" r=".65"/><circle cx="58" cy="22" r=".8"/><circle cx="91" cy="57" r=".65"/><circle cx="132" cy="32" r=".8"/><circle cx="177" cy="68" r=".65"/><circle cx="220" cy="23" r=".8"/><circle cx="209" cy="98" r=".65"/><circle cx="46" cy="99" r=".65"/></g><g fill="none" stroke="${tokens.color['electric-light']}" stroke-width=".7" opacity=".48"><path d="M-8 104 L94 18 L155 69"/><path d="M100 121 L179 39 L248 99"/><path d="M153 14 L211 72"/></g>`;
+  const { lens, ...surfaces } = tokens.glass;
   const glass = [];
-  for (const [name, value] of Object.entries(tokens.glass)) {
+  for (const [name, value] of Object.entries(surfaces)) {
     const defs = `${scene}<clipPath id="panel"><rect x="30" y="20" width="180" height="80" rx="${tokens.radius.medium}"/></clipPath><filter id="backdrop" x="-50%" y="-50%" width="200%" height="200%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="${parseFloat(value.blur)}"/><feColorMatrix type="saturate" values="${value.saturation}"/></filter>`;
     const body = `${background}<g clip-path="url(#panel)"><g filter="url(#backdrop)">${background}</g><rect x="30" y="20" width="180" height="80" rx="${tokens.radius.medium}" fill="${value.fill.color}" fill-opacity="${parseFloat(value.fill.opacity) / 100}"/></g><rect x="30.5" y="20.5" width="179" height="79" rx="${tokens.radius.medium}" fill="none" stroke="${value.border.color}" stroke-opacity="${parseFloat(value.border.opacity) / 100}"/>`;
     glass.push(`${code(name)}<br>${await preview(`glass-scene-${name}`, svg(body, 240, 120, defs), 220)}`);
   }
-  const properties = Object.entries(Object.values(tokens.glass)[0]).flatMap(([key, value]) =>
+  const properties = Object.entries(Object.values(surfaces)[0]).flatMap(([key, value]) =>
     typeof value === 'string' ? [key] : Object.keys(value).map((child) => `${key}.${child}`));
   const glassRows = [glass];
   for (const property of properties) {
-    glassRows.push(Object.values(tokens.glass).map((value) => `${code(property)}<br>${code(property.split('.').reduce((entry, key) => entry?.[key], value) ?? '—')}`));
+    glassRows.push(Object.values(surfaces).map((value) => `${code(property)}<br>${code(property.split('.').reduce((entry, key) => entry?.[key], value) ?? '—')}`));
   }
   sections.push('## Glass\n', 'The same scene appears behind each preset. Blur and saturation are simulated in the SVG.\n', table(glassRows));
+
+  const { weak, strong, ...shared } = lens;
+  sections.push('### Lens\n', 'Weak and strong set the displacement scale. Both use the same optical settings.\n',
+    table([[code('weak'), code('strong')], [code(weak), code(strong)]]),
+    table([Object.keys(shared).map(code), Object.values(shared).map(code)]));
 
   const shadowCells = [];
   for (const [name, value] of Object.entries(tokens.shadow)) {
