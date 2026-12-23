@@ -84,6 +84,23 @@ Weak and strong set the displacement scale. Both use the same optical settings.
 <tr><td align="center"><code>0.2</code></td><td align="center"><code>25</code></td><td align="center"><code>0.2</code></td><td align="center"><code>0.5</code></td><td align="center"><code>0.5</code></td><td align="center"><code>0.1</code></td></tr>
 </table>
 
+### Glass glow
+
+**weak** — Border <code>#ffffff</code> at <code>20%</code> opacity.
+
+<table>
+<tr><td align="center">Property</td><td align="center">Inner</td><td align="center">Outer</td></tr>
+<tr><td align="center"><code>color</code></td><td align="center"><code>#3b85ff</code></td><td align="center"><code>#3b85ff</code></td></tr>
+<tr><td align="center"><code>intensity</code></td><td align="center"><code>0.2</code></td><td align="center"><code>0.2</code></td></tr>
+<tr><td align="center"><code>spread</code></td><td align="center"><code>0.2</code></td><td align="center"><code>0.2</code></td></tr>
+<tr><td align="center"><code>falloff</code></td><td align="center"><code>2</code></td><td align="center"><code>2</code></td></tr>
+<tr><td align="center"><code>gradient</code></td><td align="center"><code>0</code></td><td align="center"><code>0</code></td></tr>
+<tr><td align="center"><code>start-opacity</code></td><td align="center"><code>1</code></td><td align="center"><code>1</code></td></tr>
+<tr><td align="center"><code>end-opacity</code></td><td align="center"><code>1</code></td><td align="center"><code>1</code></td></tr>
+<tr><td align="center"><code>midpoint</code></td><td align="center"><code>50%</code></td><td align="center"><code>50%</code></td></tr>
+<tr><td align="center"><code>angle</code></td><td align="center"><code>0deg</code></td><td align="center"><code>0deg</code></td></tr>
+</table>
+
 ## Shadows
 
 <table>
