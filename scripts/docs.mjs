@@ -95,8 +95,8 @@ export async function generateDocs(tokens, glowDefinitions) {
   ]));
 
   sections.push('### Glass glow\n');
-  for (const [name, { intensity, border, inner, outer }] of Object.entries(glassGlow)) {
-    sections.push(`**${name}** — Border ${code(border.color)} at ${code(border.opacity)} opacity. Glow intensity ${code(intensity)} multiplies both layers.\n`,
+  for (const [name, { intensity, inner, outer }] of Object.entries(glassGlow)) {
+    sections.push(`**${name}** — Glow intensity ${code(intensity)} multiplies both layers.\n`,
       table([['Property', 'Inner', 'Outer'], ...Object.keys(inner).map(key => [code(key), code(inner[key]), code(outer[key])])]));
   }
 

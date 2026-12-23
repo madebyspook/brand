@@ -97,7 +97,7 @@ Weak and strong set the displacement scale. Both use the same optical settings.
 
 ### Glass glow
 
-**weak** — Border <code>#ffffff</code> at <code>20%</code> opacity. Glow intensity <code>2</code> multiplies both layers.
+**weak** — Glow intensity <code>2</code> multiplies both layers.
 
 <table>
 <tr><td align="center">Property</td><td align="center">Inner</td><td align="center">Outer</td></tr>
